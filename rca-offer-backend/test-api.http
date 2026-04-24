@@ -1,0 +1,70 @@
+### Testare Creare Ofertă RCA
+POST http://localhost:8000/api/offer
+Content-Type: application/json
+Accept: application/json
+
+{
+    "provider": {
+        "organization": {
+            "businessName": "asirom"
+        },
+        "authentication": {
+            "account": "test",
+            "password": "test",
+            "code": ""
+        }
+    },
+    "product": {
+        "motor": {
+            "startDate": "2026-05-23",
+            "termTime": 12,
+            "installmentCount": 1,
+            "commissionPercentLimit": 12,
+            "generatePaymentLink": false
+        },
+        "policyholder": {
+            "lastName": "Popescu",
+            "firstName": "Ion",
+            "isForeignPerson": false,
+            "taxId": "1900101113406",
+            "nationality": "RO",
+            "citizenship": "RO",
+            "gender": "m",
+            "birthdate": "1990-01-01",
+            "email": "ion.popescu@test.ro",
+            "mobileNumber": "0722123456",
+            "identification": {
+                "idType": "CI",
+                "idNumber": "RR123456",
+                "issueAuthority": "SPCLEP Bucuresti",
+                "issueDate": "2020-01-01"
+            },
+            "address": {
+                "country": "RO",
+                "county": "B",
+                "city": "Bucuresti",
+                "cityCode": 179132,
+                "street": "Splaiul Independentei",
+                "houseNumber": "1",
+                "postcode": "010011"
+            }
+        },
+        "vehicle": {
+            "licensePlate": "B123ABC",
+            "registrationType": "registered",
+            "vin": "TESTVIN1234567873",
+            "vehicleType": "M1",
+            "brand": "Dacia",
+            "model": "Logan",
+            "yearOfConstruction": 2022,
+            "engineDisplacement": 999,
+            "enginePower": 74,
+            "totalWeight": 1500,
+            "seats": 5,
+            "fuelType": "gasoline",
+            "firstRegistration": "2022-01-01",
+            "usageType": "personal",
+            "civ_number": "X123456"
+        }
+    }
+}
